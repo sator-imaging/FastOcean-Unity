@@ -1,4 +1,4 @@
-﻿Shader "Sator Imaging/Fast Procedural Ocean"
+Shader "Sator Imaging/Fast Procedural Ocean"
 {
     Properties
     {
